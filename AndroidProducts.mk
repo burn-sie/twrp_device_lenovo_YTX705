@@ -15,4 +15,7 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/omni_YTX705.mk
+    $(LOCAL_DIR)/twrp_YTX705.mk
+
+COMMON_LUNCH_CHOICES := \
+    twrp_YTX705-eng
