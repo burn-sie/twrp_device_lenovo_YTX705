@@ -1,4 +1,4 @@
-TeamWin Recovery Project
+TeamWin Recovery Project | Android 10 and 11
 
 Device configuration for Lenovo Yoga Smart Tab (YT-X705X/F/L)
 =======================================================
